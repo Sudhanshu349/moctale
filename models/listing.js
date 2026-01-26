@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-const Review = require("./review"); // ✅ Correct import with uppercase 'R'
+const Review = require("./review"); 
 const Schema = mongoose.Schema;
 
 const listingSchema = new Schema({
@@ -17,9 +17,20 @@ const listingSchema = new Schema({
         ? "https://images.unsplash.com/photo-1625505826533-5c80aca7d157?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGdvYXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=800&q=60"
         : v,
   },
+  background_image:String,
+  actor_image:String,
+  actor1_name:String,
+  actor2_image:String,
+  actor2_name:String,
   price: Number,
+  production:String,
   location: String,
   country: String,
+
+
+
+
+  
   reviews: [
     {
       type: Schema.Types.ObjectId,
